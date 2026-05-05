@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CUSL840215MASRGR09
+CUSL840215MASRGR09
